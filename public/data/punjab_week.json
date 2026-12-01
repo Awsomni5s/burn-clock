@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-30T08:28:01Z",
+ "generated_utc": "2026-12-01T02:11:07Z",
  "window": {
   "first_date": "2026-11-23",
   "last_date": "2026-11-30"
@@ -8,23 +8,23 @@
   "MODIS": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 2256,
+   "rows": 2313,
    "first_date": "2026-11-23",
    "last_date": "2026-11-30"
   },
   "J1": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 16104,
+   "rows": 17797,
    "first_date": "2026-11-23",
-   "last_date": "2026-11-29"
+   "last_date": "2026-11-30"
   },
   "J2": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 16550,
+   "rows": 18387,
    "first_date": "2026-11-23",
-   "last_date": "2026-11-29"
+   "last_date": "2026-11-30"
   },
   "N": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_South_Asia_7d.csv",
@@ -44,7 +44,7 @@
  "median_pass_ist": {
   "T": 9.36,
   "A": 16.28,
-  "J1": 14.18,
+  "J1": 13.97,
   "J2": 13.53
  },
  "days_with_detections": {
@@ -66,7 +66,8 @@
    "2026-11-26",
    "2026-11-27",
    "2026-11-28",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-11-30"
   ],
   "J2": [
    "2026-11-23",
@@ -75,7 +76,8 @@
    "2026-11-26",
    "2026-11-27",
    "2026-11-28",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-11-30"
   ],
   "N": []
  },
@@ -155,7 +157,7 @@
    "daytime": {
     "T": 0,
     "A": 1,
-    "J1": 6,
+    "J1": 8,
     "J2": 10,
     "N": 0
    }
@@ -235,7 +237,7 @@
    "daytime": {
     "T": 0,
     "A": 0,
-    "J1": 0,
+    "J1": 1,
     "J2": 1,
     "N": 0
    }
@@ -265,7 +267,7 @@
    "daytime": {
     "T": 0,
     "A": 37,
-    "J1": 54,
+    "J1": 57,
     "J2": 51,
     "N": 0
    }
@@ -296,7 +298,7 @@
     "T": 0,
     "A": 0,
     "J1": 0,
-    "J2": 1,
+    "J2": 2,
     "N": 0
    }
   }
@@ -320,7 +322,8 @@
    "2026-11-26": 21,
    "2026-11-27": 16,
    "2026-11-28": 12,
-   "2026-11-29": 6
+   "2026-11-29": 6,
+   "2026-11-30": 6
   },
   "J2": {
    "2026-11-23": 64,
@@ -329,7 +332,8 @@
    "2026-11-26": 25,
    "2026-11-27": 11,
    "2026-11-28": 18,
-   "2026-11-29": 8
+   "2026-11-29": 8,
+   "2026-11-30": 1
   },
   "N": {}
  },
