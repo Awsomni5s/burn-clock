@@ -1,30 +1,30 @@
 {
- "generated_utc": "2026-12-04T07:57:57Z",
+ "generated_utc": "2026-12-04T20:53:41Z",
  "window": {
   "first_date": "2026-11-27",
-  "last_date": "2026-12-03"
+  "last_date": "2026-12-04"
  },
  "feeds": {
   "MODIS": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 1616,
+   "rows": 1741,
    "first_date": "2026-11-27",
-   "last_date": "2026-12-03"
+   "last_date": "2026-12-04"
   },
   "J1": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 14148,
+   "rows": 15094,
    "first_date": "2026-11-27",
-   "last_date": "2026-12-03"
+   "last_date": "2026-12-04"
   },
   "J2": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 14410,
+   "rows": 15795,
    "first_date": "2026-11-27",
-   "last_date": "2026-12-03"
+   "last_date": "2026-12-04"
   },
   "N": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_South_Asia_7d.csv",
@@ -43,7 +43,7 @@
  },
  "median_pass_ist": {
   "T": 9.2,
-  "A": 16.33,
+  "A": 16.13,
   "J1": 13.65,
   "J2": 13.65
  },
@@ -53,7 +53,8 @@
   ],
   "A": [
    "2026-11-27",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-12-04"
   ],
   "J1": [
    "2026-11-27",
@@ -67,7 +68,8 @@
    "2026-11-28",
    "2026-11-29",
    "2026-11-30",
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-04"
   ],
   "N": []
  },
@@ -148,7 +150,7 @@
     "T": 0,
     "A": 0,
     "J1": 3,
-    "J2": 4,
+    "J2": 7,
     "N": 0
    }
   },
@@ -186,7 +188,7 @@
    "name": "Bathinda",
    "daytime": {
     "T": 0,
-    "A": 0,
+    "A": 2,
     "J1": 6,
     "J2": 0,
     "N": 0
@@ -208,7 +210,7 @@
     "T": 0,
     "A": 0,
     "J1": 5,
-    "J2": 3,
+    "J2": 9,
     "N": 0
    }
   },
@@ -276,7 +278,7 @@
    "name": "Sahibzada Ajit Singh Nagar",
    "daytime": {
     "T": 0,
-    "A": 0,
+    "A": 1,
     "J1": 2,
     "J2": 0,
     "N": 0
@@ -299,7 +301,8 @@
   },
   "A": {
    "2026-11-27": 2,
-   "2026-11-29": 2
+   "2026-11-29": 2,
+   "2026-12-04": 3
   },
   "J1": {
    "2026-11-27": 16,
@@ -313,7 +316,8 @@
    "2026-11-28": 18,
    "2026-11-29": 8,
    "2026-11-30": 1,
-   "2026-12-01": 3
+   "2026-12-01": 3,
+   "2026-12-04": 9
   },
   "N": {}
  },
