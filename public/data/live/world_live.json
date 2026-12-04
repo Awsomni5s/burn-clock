@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-03T07:28:31.977Z",
+ "generated_utc": "2026-12-04T07:58:30.589Z",
  "window": {
-  "first_date": "2026-11-26",
-  "last_date": "2026-12-03"
+  "first_date": "2026-11-27",
+  "last_date": "2026-12-04"
  },
  "month": 12,
  "areas": [
@@ -17,29 +17,11 @@
     -42
    ],
    "status": "signal",
-   "ratio": 0.5309163616576746,
+   "ratio": 0.4928578411087374,
    "low": 0.1716771113041298,
    "high": 0.23173986075308536,
-   "aqua": 1035,
-   "noaa20": 1785,
-   "reason": null
-  },
-  {
-   "id": "ZWE",
-   "name": "Zimbabwe",
-   "kind": "country",
-   "box": [
-    -22.271612,
-    25.264226000000008,
-    -15.507787,
-    32.849860999999976
-   ],
-   "status": "signal",
-   "ratio": 0.3096942527099789,
-   "low": 0.040009444094168435,
-   "high": 0.1633334206813762,
-   "aqua": 42,
-   "noaa20": 141,
+   "aqua": 851,
+   "noaa20": 1581,
    "reason": null
   },
   {
@@ -53,11 +35,29 @@
     -34.72999299999998
    ],
    "status": "signal",
-   "ratio": 0.4671198587967466,
+   "ratio": 0.4753579298346474,
    "low": 0.19831801342552724,
    "high": 0.29534474348625245,
-   "aqua": 5789,
-   "noaa20": 12175,
+   "aqua": 5444,
+   "noaa20": 11251,
+   "reason": null
+  },
+  {
+   "id": "COG",
+   "name": "Republic of the Congo",
+   "kind": "country",
+   "box": [
+    -5.037987,
+    11.093772999999999,
+    3.728197,
+    18.45306499999998
+   ],
+   "status": "signal",
+   "ratio": 0.46213434738825365,
+   "low": 0.1525843574160348,
+   "high": 0.32840994383544886,
+   "aqua": 61,
+   "noaa20": 148,
    "reason": null
   },
   {
@@ -71,29 +71,29 @@
     -54.292959999999994
    ],
    "status": "signal",
-   "ratio": 0.35229981976506486,
+   "ratio": 0.3683578343401278,
    "low": 0.19963834484075255,
    "high": 0.30584666265284377,
-   "aqua": 68,
-   "noaa20": 194,
+   "aqua": 70,
+   "noaa20": 191,
    "reason": null
   },
   {
-   "id": "BEN",
-   "name": "Benin",
+   "id": "ZWE",
+   "name": "Zimbabwe",
    "kind": "country",
    "box": [
-    6.142158,
-    0.7723359999999957,
-    12.235636,
-    3.797112000000027
+    -22.271612,
+    25.264226000000008,
+    -15.507787,
+    32.849860999999976
    ],
    "status": "signal",
-   "ratio": 0.274261331413798,
-   "low": 0.18981684245658192,
-   "high": 0.25996026807325,
-   "aqua": 341,
-   "noaa20": 1231,
+   "ratio": 0.19321632580578327,
+   "low": 0.040009444094168435,
+   "high": 0.1633334206813762,
+   "aqua": 42,
+   "noaa20": 226,
    "reason": null
   },
   {
@@ -107,65 +107,11 @@
     33.48568799999998
    ],
    "status": "signal",
-   "ratio": 0.1117797557690151,
+   "ratio": 0.10930201611248108,
    "low": 0.061398254994314394,
    "high": 0.10607381832147665,
-   "aqua": 76,
-   "noaa20": 698,
-   "reason": null
-  },
-  {
-   "id": "LAO",
-   "name": "Lao PDR",
-   "kind": "country",
-   "box": [
-    13.881091,
-    100.11598800000002,
-    22.464753,
-    107.564525
-   ],
-   "status": "signal",
-   "ratio": 0.241806608917441,
-   "low": 0.17599098899510168,
-   "high": 0.2412076264071456,
-   "aqua": 165,
-   "noaa20": 717,
-   "reason": null
-  },
-  {
-   "id": "THA",
-   "name": "Thailand",
-   "kind": "country",
-   "box": [
-    5.691384,
-    97.37589600000001,
-    20.41785,
-    105.58903900000001
-   ],
-   "status": "within",
-   "ratio": 0.21954224433858024,
-   "low": 0.17234467369969173,
-   "high": 0.23264097573234116,
-   "aqua": 175,
-   "noaa20": 839,
-   "reason": null
-  },
-  {
-   "id": "IDN",
-   "name": "Indonesia",
-   "kind": "country",
-   "box": [
-    -10.359987,
-    95.293026,
-    5.479821,
-    141.03385200000002
-   ],
-   "status": "within",
-   "ratio": 0.23094865223993927,
-   "low": 0.16422687837893168,
-   "high": 0.25689340912876885,
-   "aqua": 390,
-   "noaa20": 1756,
+   "aqua": 79,
+   "noaa20": 742,
    "reason": null
   },
   {
@@ -178,30 +124,12 @@
     -12.040557,
     50.47653700000001
    ],
-   "status": "within",
-   "ratio": 0.1492163986657302,
+   "status": "signal",
+   "ratio": 0.17397919325073102,
    "low": 0.11474988427441432,
    "high": 0.16899857965301307,
-   "aqua": 777,
-   "noaa20": 5364,
-   "reason": null
-  },
-  {
-   "id": "PAK",
-   "name": "Pakistan",
-   "kind": "country",
-   "box": [
-    23.691965,
-    60.87424800000002,
-    37.133031,
-    77.83745099999999
-   ],
-   "status": "within",
-   "ratio": 0.16520884134933495,
-   "low": 0.13461119121841147,
-   "high": 0.18793061790773657,
-   "aqua": 128,
-   "noaa20": 816,
+   "aqua": 809,
+   "noaa20": 4790,
    "reason": null
   },
   {
@@ -215,47 +143,65 @@
     24.079904999999997
    ],
    "status": "within",
-   "ratio": 0.149471993592822,
+   "ratio": 0.1702655094463451,
    "low": 0.10664876312771257,
    "high": 0.17458770742648233,
-   "aqua": 103,
-   "noaa20": 714,
+   "aqua": 117,
+   "noaa20": 712,
    "reason": null
   },
   {
-   "id": "COG",
-   "name": "Republic of the Congo",
+   "id": "IDN",
+   "name": "Indonesia",
    "kind": "country",
    "box": [
-    -5.037987,
-    11.093772999999999,
-    3.728197,
-    18.45306499999998
+    -10.359987,
+    95.293026,
+    5.479821,
+    141.03385200000002
    ],
    "status": "within",
-   "ratio": 0.28031099759615385,
-   "low": 0.1525843574160348,
-   "high": 0.32840994383544886,
-   "aqua": 38,
-   "noaa20": 152,
+   "ratio": 0.2386222334380141,
+   "low": 0.16422687837893168,
+   "high": 0.25689340912876885,
+   "aqua": 341,
+   "noaa20": 1486,
    "reason": null
   },
   {
-   "id": "punjab",
-   "name": "Punjab + Haryana",
-   "kind": "preset",
+   "id": "BEN",
+   "name": "Benin",
+   "kind": "country",
    "box": [
-    27.6,
-    73.8,
-    32.6,
-    77.6
+    6.142158,
+    0.7723359999999957,
+    12.235636,
+    3.797112000000027
    ],
    "status": "within",
-   "ratio": 0.19483229607654357,
-   "low": 0.10927595805243209,
-   "high": 0.2373537484497119,
-   "aqua": 63,
-   "noaa20": 333,
+   "ratio": 0.22927225966811732,
+   "low": 0.18981684245658192,
+   "high": 0.25996026807325,
+   "aqua": 289,
+   "noaa20": 1248,
+   "reason": null
+  },
+  {
+   "id": "COL",
+   "name": "Colombia",
+   "kind": "country",
+   "box": [
+    -4.298187,
+    -78.99093499999998,
+    12.437303,
+    -66.876326
+   ],
+   "status": "within",
+   "ratio": 0.25823625229842867,
+   "low": 0.22030627348266024,
+   "high": 0.2973823636248165,
+   "aqua": 250,
+   "noaa20": 972,
    "reason": null
   },
   {
@@ -269,101 +215,29 @@
     -57.49837100000002
    ],
    "status": "within",
-   "ratio": 0.25084643108909127,
+   "ratio": 0.25450308460350946,
    "low": 0.22942992686895214,
    "high": 0.3096980075055733,
    "aqua": 90,
-   "noaa20": 348,
+   "noaa20": 343,
    "reason": null
   },
   {
-   "id": "VNM",
-   "name": "Vietnam",
+   "id": "LAO",
+   "name": "Lao PDR",
    "kind": "country",
    "box": [
-    8.59976,
-    102.170436,
-    23.352063,
-    109.33526999999998
+    13.881091,
+    100.11598800000002,
+    22.464753,
+    107.564525
    ],
    "status": "within",
-   "ratio": 0.22637390780600608,
-   "low": 0.2080738859850595,
-   "high": 0.28087036762349754,
-   "aqua": 169,
-   "noaa20": 788,
-   "reason": null
-  },
-  {
-   "id": "TZA",
-   "name": "Tanzania",
-   "kind": "country",
-   "box": [
-    -11.720938,
-    29.33999799999998,
-    -0.95,
-    40.31659000000002
-   ],
-   "status": "within",
-   "ratio": 0.11017325372682657,
-   "low": 0.06730817024981696,
-   "high": 0.13754835866383197,
-   "aqua": 536,
-   "noaa20": 4939,
-   "reason": null
-  },
-  {
-   "id": "MMR",
-   "name": "Myanmar",
-   "kind": "country",
-   "box": [
-    9.93296,
-    92.30323399999997,
-    28.335945,
-    101.180005
-   ],
-   "status": "within",
-   "ratio": 0.16191391151181603,
-   "low": 0.14997473356592336,
-   "high": 0.20244471501782604,
-   "aqua": 193,
-   "noaa20": 1269,
-   "reason": null
-  },
-  {
-   "id": "MOZ",
-   "name": "Mozambique",
-   "kind": "country",
-   "box": [
-    -26.742192,
-    30.17948100000001,
-    -10.317096,
-    40.77547500000003
-   ],
-   "status": "within",
-   "ratio": 0.1018891621748914,
-   "low": 0.09585885096647774,
-   "high": 0.1293959142612154,
-   "aqua": 413,
-   "noaa20": 4137,
-   "reason": null
-  },
-  {
-   "id": "IND",
-   "name": "India",
-   "kind": "country",
-   "box": [
-    7.965535,
-    68.17664500000001,
-    35.49401,
-    97.40256099999999
-   ],
-   "status": "within",
-   "ratio": 0.137866969752024,
-   "low": 0.1345923421140341,
-   "high": 0.1816806584349115,
-   "aqua": 832,
-   "noaa20": 6457,
+   "ratio": 0.18910384538613934,
+   "low": 0.17599098899510168,
+   "high": 0.2412076264071456,
+   "aqua": 115,
+   "noaa20": 639,
    "reason": null
   },
   {
@@ -377,29 +251,47 @@
     -7.539715000000001
    ],
    "status": "within",
-   "ratio": 0.3075071944399196,
+   "ratio": 0.3139135943240846,
    "low": 0.30614174650957765,
    "high": 0.41324813289265344,
-   "aqua": 32,
-   "noaa20": 105,
+   "aqua": 56,
+   "noaa20": 180,
    "reason": null
   },
   {
-   "id": "MWI",
-   "name": "Malawi",
+   "id": "CIV",
+   "name": "Côte d'Ivoire",
    "kind": "country",
    "box": [
-    -16.8013,
-    32.688165000000026,
-    -9.230599,
-    35.771905000000004
+    4.338288,
+    -8.602880000000027,
+    10.524061,
+    -2.562189999999987
    ],
    "status": "within",
-   "ratio": 0.12476887947319934,
-   "low": 0.04782423365146927,
-   "high": 0.18256712024681365,
-   "aqua": 146,
-   "noaa20": 1196,
+   "ratio": 0.28049849561859874,
+   "low": 0.27448999257084983,
+   "high": 0.3705227340632332,
+   "aqua": 393,
+   "noaa20": 1437,
+   "reason": null
+  },
+  {
+   "id": "MMR",
+   "name": "Myanmar",
+   "kind": "country",
+   "box": [
+    9.93296,
+    92.30323399999997,
+    28.335945,
+    101.180005
+   ],
+   "status": "within",
+   "ratio": 0.15013659431336787,
+   "low": 0.14997473356592336,
+   "high": 0.20244471501782604,
+   "aqua": 187,
+   "noaa20": 1326,
    "reason": null
   },
   {
@@ -413,47 +305,11 @@
     153.56946900000003
    ],
    "status": "within",
-   "ratio": 0.30275363859489496,
+   "ratio": 0.3177112663959366,
    "low": 0.2950327530473154,
    "high": 0.44335859678848577,
-   "aqua": 958,
-   "noaa20": 3160,
-   "reason": null
-  },
-  {
-   "id": "RUS",
-   "name": "Russia",
-   "kind": "country",
-   "box": [
-    41.151416,
-    19.66064,
-    81.2504,
-    -169.89958000000001
-   ],
-   "status": "within",
-   "ratio": 0.14080328027049122,
-   "low": 0.1170021095922833,
-   "high": 0.2133484537363648,
-   "aqua": 206,
-   "noaa20": 1535,
-   "reason": null
-  },
-  {
-   "id": "ZAF",
-   "name": "South Africa",
-   "kind": "country",
-   "box": [
-    -34.819166,
-    16.34497699999997,
-    -22.091313,
-    32.83012000000002
-   ],
-   "status": "within",
-   "ratio": 0.2416852067076208,
-   "low": 0.19635965962154625,
-   "high": 0.3734186321752193,
-   "aqua": 161,
-   "noaa20": 665,
+   "aqua": 1103,
+   "noaa20": 3467,
    "reason": null
   },
   {
@@ -467,11 +323,65 @@
     156.01996499999996
    ],
    "status": "within",
-   "ratio": 0.19546417973717678,
+   "ratio": 0.22004221301647336,
    "low": 0.12442464924297995,
    "high": 0.3105299139336327,
+   "aqua": 324,
+   "noaa20": 1621,
+   "reason": null
+  },
+  {
+   "id": "ZAF",
+   "name": "South Africa",
+   "kind": "country",
+   "box": [
+    -34.819166,
+    16.34497699999997,
+    -22.091313,
+    32.83012000000002
+   ],
+   "status": "within",
+   "ratio": 0.250705817956585,
+   "low": 0.19635965962154625,
+   "high": 0.3734186321752193,
+   "aqua": 165,
+   "noaa20": 657,
+   "reason": null
+  },
+  {
+   "id": "RUS",
+   "name": "Russia",
+   "kind": "country",
+   "box": [
+    41.151416,
+    19.66064,
+    81.2504,
+    -169.89958000000001
+   ],
+   "status": "within",
+   "ratio": 0.13613937255014094,
+   "low": 0.1170021095922833,
+   "high": 0.2133484537363648,
+   "aqua": 208,
+   "noaa20": 1603,
+   "reason": null
+  },
+  {
+   "id": "TZA",
+   "name": "Tanzania",
+   "kind": "country",
+   "box": [
+    -11.720938,
+    29.33999799999998,
+    -0.95,
+    40.31659000000002
+   ],
+   "status": "within",
+   "ratio": 0.08464030335917674,
+   "low": 0.06730817024981696,
+   "high": 0.13754835866383197,
    "aqua": 348,
-   "noaa20": 1960,
+   "noaa20": 4174,
    "reason": null
   },
   {
@@ -485,119 +395,47 @@
     -53.628349000000014
    ],
    "status": "within",
-   "ratio": 0.21470072872698773,
+   "ratio": 0.23664848359720517,
    "low": 0.16873884549681956,
    "high": 0.45349712127011643,
-   "aqua": 137,
-   "noaa20": 641,
+   "aqua": 147,
+   "noaa20": 624,
    "reason": null
   },
   {
-   "id": "COL",
-   "name": "Colombia",
+   "id": "MWI",
+   "name": "Malawi",
    "kind": "country",
    "box": [
-    -4.298187,
-    -78.99093499999998,
-    12.437303,
-    -66.876326
+    -16.8013,
+    32.688165000000026,
+    -9.230599,
+    35.771905000000004
    ],
-   "status": "below",
-   "ratio": 0.21371461728009664,
-   "low": 0.22030627348266024,
-   "high": 0.2973823636248165,
-   "aqua": 245,
-   "noaa20": 1151,
+   "status": "within",
+   "ratio": 0.09385390270202451,
+   "low": 0.04782423365146927,
+   "high": 0.18256712024681365,
+   "aqua": 91,
+   "noaa20": 991,
    "reason": null
   },
   {
-   "id": "SDN",
-   "name": "Sudan",
+   "id": "IND",
+   "name": "India",
    "kind": "country",
    "box": [
-    8.229188,
-    21.93680999999998,
-    22,
-    38.41008999999997
+    7.965535,
+    68.17664500000001,
+    35.49401,
+    97.40256099999999
    ],
    "status": "below",
-   "ratio": 0.26086869563194126,
-   "low": 0.2719726445435145,
-   "high": 0.3671246696568006,
-   "aqua": 2286,
-   "noaa20": 8792,
-   "reason": null
-  },
-  {
-   "id": "CIV",
-   "name": "Côte d'Ivoire",
-   "kind": "country",
-   "box": [
-    4.338288,
-    -8.602880000000027,
-    10.524061,
-    -2.562189999999987
-   ],
-   "status": "below",
-   "ratio": 0.2610718822509817,
-   "low": 0.27448999257084983,
-   "high": 0.3705227340632332,
-   "aqua": 294,
-   "noaa20": 1155,
-   "reason": null
-  },
-  {
-   "id": "BFA",
-   "name": "Burkina Faso",
-   "kind": "country",
-   "box": [
-    9.610835,
-    -5.470565000000079,
-    15.116158,
-    2.1771079999999756
-   ],
-   "status": "below",
-   "ratio": 0.20393542157822392,
-   "low": 0.22083023790615236,
-   "high": 0.29808964161672385,
-   "aqua": 824,
-   "noaa20": 4026,
-   "reason": null
-  },
-  {
-   "id": "KHM",
-   "name": "Cambodia",
-   "kind": "country",
-   "box": [
-    10.486544,
-    102.34809899999999,
-    14.570584,
-    107.61454800000001
-   ],
-   "status": "below",
-   "ratio": 0.21493748909295596,
-   "low": 0.21973588494820204,
-   "high": 0.3152810831300853,
-   "aqua": 53,
-   "noaa20": 258,
-   "reason": null
-  },
-  {
-   "id": "NGA",
-   "name": "Nigeria",
-   "kind": "country",
-   "box": [
-    4.240594,
-    2.6917020000000207,
-    13.865924,
-    14.577178000000004
-   ],
-   "status": "below",
-   "ratio": 0.1882831382597856,
-   "low": 0.20596865323536562,
-   "high": 0.2780286006543259,
-   "aqua": 1415,
-   "noaa20": 7658,
+   "ratio": 0.13076898516237156,
+   "low": 0.1345923421140341,
+   "high": 0.1816806584349115,
+   "aqua": 736,
+   "noaa20": 6022,
    "reason": null
   },
   {
@@ -611,83 +449,11 @@
     23.886889999999994
    ],
    "status": "below",
-   "ratio": 0.25350869235793055,
+   "ratio": 0.2705694360499726,
    "low": 0.27977515325086244,
    "high": 0.37765695475660266,
-   "aqua": 2035,
-   "noaa20": 8073,
-   "reason": null
-  },
-  {
-   "id": "MLI",
-   "name": "Mali",
-   "kind": "country",
-   "box": [
-    10.096361,
-    -12.170749999999998,
-    24.974574,
-    4.27021000000002
-   ],
-   "status": "below",
-   "ratio": 0.19549197384997768,
-   "low": 0.21754814663874894,
-   "high": 0.29365928181215106,
-   "aqua": 1173,
-   "noaa20": 6017,
-   "reason": null
-  },
-  {
-   "id": "africa",
-   "name": "Central African savanna",
-   "kind": "preset",
-   "box": [
-    5,
-    18,
-    10,
-    30
-   ],
-   "status": "below",
-   "ratio": 0.2828780847596442,
-   "low": 0.3236077135134435,
-   "high": 0.43682472228565367,
-   "aqua": 2946,
-   "noaa20": 10515,
-   "reason": null
-  },
-  {
-   "id": "ETH",
-   "name": "Ethiopia",
-   "kind": "country",
-   "box": [
-    3.42206,
-    32.95418000000001,
-    14.95943,
-    47.78942000000001
-   ],
-   "status": "below",
-   "ratio": 0.23296215580583518,
-   "low": 0.2704525837981111,
-   "high": 0.36507280227156724,
-   "aqua": 1134,
-   "noaa20": 4922,
-   "reason": null
-  },
-  {
-   "id": "SSD",
-   "name": "South Sudan",
-   "kind": "country",
-   "box": [
-    3.509172,
-    23.886979999999994,
-    12.248008,
-    35.298006999999984
-   ],
-   "status": "below",
-   "ratio": 0.2736460461361452,
-   "low": 0.324136005892712,
-   "high": 0.43753784240678456,
-   "aqua": 3658,
-   "noaa20": 13425,
+   "aqua": 2321,
+   "noaa20": 8627,
    "reason": null
   },
   {
@@ -701,29 +467,173 @@
     -59.758285
    ],
    "status": "below",
-   "ratio": 0.1816387038021849,
+   "ratio": 0.21398845407028955,
    "low": 0.22518831215698015,
    "high": 0.30397242652827394,
-   "aqua": 336,
-   "noaa20": 1872,
+   "aqua": 384,
+   "noaa20": 1816,
    "reason": null
   },
   {
-   "id": "CHN",
-   "name": "China",
+   "id": "THA",
+   "name": "Thailand",
    "kind": "country",
    "box": [
-    18.197701,
-    73.67537900000002,
-    53.4588,
-    135.02631099999996
+    5.691384,
+    97.37589600000001,
+    20.41785,
+    105.58903900000001
    ],
    "status": "below",
-   "ratio": 0.13456071605965692,
-   "low": 0.15801497423443214,
-   "high": 0.2352108537302284,
-   "aqua": 1347,
-   "noaa20": 10728,
+   "ratio": 0.1605345467601964,
+   "low": 0.17234467369969173,
+   "high": 0.23264097573234116,
+   "aqua": 115,
+   "noaa20": 754,
+   "reason": null
+  },
+  {
+   "id": "MOZ",
+   "name": "Mozambique",
+   "kind": "country",
+   "box": [
+    -26.742192,
+    30.17948100000001,
+    -10.317096,
+    40.77547500000003
+   ],
+   "status": "below",
+   "ratio": 0.08659633317105273,
+   "low": 0.09585885096647774,
+   "high": 0.1293959142612154,
+   "aqua": 327,
+   "noaa20": 3854,
+   "reason": null
+  },
+  {
+   "id": "VNM",
+   "name": "Vietnam",
+   "kind": "country",
+   "box": [
+    8.59976,
+    102.170436,
+    23.352063,
+    109.33526999999998
+   ],
+   "status": "below",
+   "ratio": 0.1806879160129311,
+   "low": 0.2080738859850595,
+   "high": 0.28087036762349754,
+   "aqua": 120,
+   "noaa20": 701,
+   "reason": null
+  },
+  {
+   "id": "SDN",
+   "name": "Sudan",
+   "kind": "country",
+   "box": [
+    8.229188,
+    21.93680999999998,
+    22,
+    38.41008999999997
+   ],
+   "status": "below",
+   "ratio": 0.23453756500506012,
+   "low": 0.2719726445435145,
+   "high": 0.3671246696568006,
+   "aqua": 2023,
+   "noaa20": 8654,
+   "reason": null
+  },
+  {
+   "id": "BFA",
+   "name": "Burkina Faso",
+   "kind": "country",
+   "box": [
+    9.610835,
+    -5.470565000000079,
+    15.116158,
+    2.1771079999999756
+   ],
+   "status": "below",
+   "ratio": 0.1857246281802065,
+   "low": 0.22083023790615236,
+   "high": 0.29808964161672385,
+   "aqua": 800,
+   "noaa20": 4292,
+   "reason": null
+  },
+  {
+   "id": "PAK",
+   "name": "Pakistan",
+   "kind": "country",
+   "box": [
+    23.691965,
+    60.87424800000002,
+    37.133031,
+    77.83745099999999
+   ],
+   "status": "below",
+   "ratio": 0.1155129560079624,
+   "low": 0.13461119121841147,
+   "high": 0.18793061790773657,
+   "aqua": 68,
+   "noaa20": 620,
+   "reason": null
+  },
+  {
+   "id": "MLI",
+   "name": "Mali",
+   "kind": "country",
+   "box": [
+    10.096361,
+    -12.170749999999998,
+    24.974574,
+    4.27021000000002
+   ],
+   "status": "below",
+   "ratio": 0.17998098830320736,
+   "low": 0.21754814663874894,
+   "high": 0.29365928181215106,
+   "aqua": 1256,
+   "noaa20": 6998,
+   "reason": null
+  },
+  {
+   "id": "NGA",
+   "name": "Nigeria",
+   "kind": "country",
+   "box": [
+    4.240594,
+    2.6917020000000207,
+    13.865924,
+    14.577178000000004
+   ],
+   "status": "below",
+   "ratio": 0.1694475993321678,
+   "low": 0.20596865323536562,
+   "high": 0.2780286006543259,
+   "aqua": 1323,
+   "noaa20": 7956,
+   "reason": null
+  },
+  {
+   "id": "africa",
+   "name": "Central African savanna",
+   "kind": "preset",
+   "box": [
+    5,
+    18,
+    10,
+    30
+   ],
+   "status": "below",
+   "ratio": 0.2568689944777414,
+   "low": 0.3236077135134435,
+   "high": 0.43682472228565367,
+   "aqua": 2855,
+   "noaa20": 11222,
    "reason": null
   },
   {
@@ -737,11 +647,47 @@
     16.01285200000001
    ],
    "status": "below",
-   "ratio": 0.17673428886261575,
+   "ratio": 0.17965031008643556,
    "low": 0.23061545629149965,
    "high": 0.31129830483823956,
-   "aqua": 959,
-   "noaa20": 5585,
+   "aqua": 1060,
+   "noaa20": 6073,
+   "reason": null
+  },
+  {
+   "id": "ETH",
+   "name": "Ethiopia",
+   "kind": "country",
+   "box": [
+    3.42206,
+    32.95418000000001,
+    14.95943,
+    47.78942000000001
+   ],
+   "status": "below",
+   "ratio": 0.2102929342776147,
+   "low": 0.2704525837981111,
+   "high": 0.36507280227156724,
+   "aqua": 991,
+   "noaa20": 4765,
+   "reason": null
+  },
+  {
+   "id": "CHN",
+   "name": "China",
+   "kind": "country",
+   "box": [
+    18.197701,
+    73.67537900000002,
+    53.4588,
+    135.02631099999996
+   ],
+   "status": "below",
+   "ratio": 0.1351319090884972,
+   "low": 0.15801497423443214,
+   "high": 0.2352108537302284,
+   "aqua": 1342,
+   "noaa20": 10643,
    "reason": null
   },
   {
@@ -755,29 +701,11 @@
     27.37422600000002
    ],
    "status": "below",
-   "ratio": 0.22794501910962112,
+   "ratio": 0.23060297623774612,
    "low": 0.2979129058242511,
    "high": 0.4021403598174257,
-   "aqua": 3002,
-   "noaa20": 13446,
-   "reason": null
-  },
-  {
-   "id": "MEX",
-   "name": "Mexico",
-   "kind": "country",
-   "box": [
-    14.538829,
-    -117.12775999999997,
-    32.72083,
-    -86.811982
-   ],
-   "status": "below",
-   "ratio": 0.16428984668402896,
-   "low": 0.21642435302327542,
-   "high": 0.29214231910240646,
-   "aqua": 162,
-   "noaa20": 1019,
+   "aqua": 3381,
+   "noaa20": 14969,
    "reason": null
   },
   {
@@ -791,11 +719,65 @@
     -66.96465999999998
    ],
    "status": "below",
-   "ratio": 0.19983733689757321,
+   "ratio": 0.20224963945545887,
    "low": 0.26913214617697256,
    "high": 0.3632903979188187,
-   "aqua": 405,
-   "noaa20": 2108,
+   "aqua": 427,
+   "noaa20": 2196,
+   "reason": null
+  },
+  {
+   "id": "SSD",
+   "name": "South Sudan",
+   "kind": "country",
+   "box": [
+    3.509172,
+    23.886979999999994,
+    12.248008,
+    35.298006999999984
+   ],
+   "status": "below",
+   "ratio": 0.2357415629199971,
+   "low": 0.324136005892712,
+   "high": 0.43753784240678456,
+   "aqua": 2910,
+   "noaa20": 12397,
+   "reason": null
+  },
+  {
+   "id": "KHM",
+   "name": "Cambodia",
+   "kind": "country",
+   "box": [
+    10.486544,
+    102.34809899999999,
+    14.570584,
+    107.61454800000001
+   ],
+   "status": "below",
+   "ratio": 0.16861851046727916,
+   "low": 0.21973588494820204,
+   "high": 0.3152810831300853,
+   "aqua": 39,
+   "noaa20": 242,
+   "reason": null
+  },
+  {
+   "id": "MEX",
+   "name": "Mexico",
+   "kind": "country",
+   "box": [
+    14.538829,
+    -117.12775999999997,
+    32.72083,
+    -86.811982
+   ],
+   "status": "below",
+   "ratio": 0.15620106968452058,
+   "low": 0.21642435302327542,
+   "high": 0.29214231910240646,
+   "aqua": 164,
+   "noaa20": 1085,
    "reason": null
   },
   {
@@ -809,65 +791,11 @@
     1.0601219999999785
    ],
    "status": "below",
-   "ratio": 0.19864555173110576,
+   "ratio": 0.19420585453453615,
    "low": 0.27010970079940777,
    "high": 0.37227549564897755,
-   "aqua": 639,
-   "noaa20": 3223,
-   "reason": null
-  },
-  {
-   "id": "UGA",
-   "name": "Uganda",
-   "kind": "country",
-   "box": [
-    -1.443322,
-    29.579466000000025,
-    4.249885,
-    35.03598999999997
-   ],
-   "status": "below",
-   "ratio": 0.14536098828101765,
-   "low": 0.2334349564267862,
-   "high": 0.3377041840349694,
-   "aqua": 325,
-   "noaa20": 2250,
-   "reason": null
-  },
-  {
-   "id": "SEN",
-   "name": "Senegal",
-   "kind": "country",
-   "box": [
-    12.33209,
-    -17.625043000000005,
-    16.598264,
-    -11.467898999999989
-   ],
-   "status": "below",
-   "ratio": 0.1485919339841934,
-   "low": 0.2784874256868279,
-   "high": 0.3855155056273909,
-   "aqua": 34,
-   "noaa20": 225,
-   "reason": null
-  },
-  {
-   "id": "COD",
-   "name": "DR Congo",
-   "kind": "country",
-   "box": [
-    -13.257227,
-    12.182337000000018,
-    5.256088,
-    31.174149
-   ],
-   "status": "below",
-   "ratio": 0.15255808150795258,
-   "low": 0.3016058002502953,
-   "high": 0.4071252458838698,
-   "aqua": 518,
-   "noaa20": 3527,
+   "aqua": 685,
+   "noaa20": 3534,
    "reason": null
   },
   {
@@ -881,12 +809,66 @@
     -7.832100000000082
    ],
    "status": "below",
-   "ratio": 0.11423474995420409,
+   "ratio": 0.1476785729871898,
    "low": 0.2431182271057043,
    "high": 0.32817528014089786,
-   "aqua": 301,
-   "noaa20": 2650,
+   "aqua": 490,
+   "noaa20": 3337,
    "reason": null
+  },
+  {
+   "id": "COD",
+   "name": "DR Congo",
+   "kind": "country",
+   "box": [
+    -13.257227,
+    12.182337000000018,
+    5.256088,
+    31.174149
+   ],
+   "status": "below",
+   "ratio": 0.16607062540580964,
+   "low": 0.3016058002502953,
+   "high": 0.4071252458838698,
+   "aqua": 565,
+   "noaa20": 3534,
+   "reason": null
+  },
+  {
+   "id": "UGA",
+   "name": "Uganda",
+   "kind": "country",
+   "box": [
+    -1.443322,
+    29.579466000000025,
+    4.249885,
+    35.03598999999997
+   ],
+   "status": "below",
+   "ratio": 0.11715500582404563,
+   "low": 0.2334349564267862,
+   "high": 0.3377041840349694,
+   "aqua": 217,
+   "noaa20": 1864,
+   "reason": null
+  },
+  {
+   "id": "punjab",
+   "name": "Punjab + Haryana",
+   "kind": "preset",
+   "box": [
+    27.6,
+    73.8,
+    32.6,
+    77.6
+   ],
+   "status": "unknown",
+   "ratio": null,
+   "low": null,
+   "high": null,
+   "aqua": 17,
+   "noaa20": 237,
+   "reason": "Too few Aqua cell-days this week (17; needs 30). Aqua may not have passed over much of this area."
   },
   {
    "id": "parana",
@@ -903,8 +885,8 @@
    "low": null,
    "high": null,
    "aqua": 4,
-   "noaa20": 23,
-   "reason": "Too few fires this week (23 NOAA-20 cell-days; needs 100)."
+   "noaa20": 22,
+   "reason": "Too few fires this week (22 NOAA-20 cell-days; needs 100)."
   },
   {
    "id": "kalimantan",
@@ -920,9 +902,9 @@
    "ratio": null,
    "low": null,
    "high": null,
-   "aqua": 24,
-   "noaa20": 157,
-   "reason": "Too few Aqua cell-days this week (24; needs 30). Aqua may not have passed over much of this area."
+   "aqua": 28,
+   "noaa20": 127,
+   "reason": "Too few Aqua cell-days this week (28; needs 30). Aqua may not have passed over much of this area."
   },
   {
    "id": "california",
@@ -939,8 +921,8 @@
    "low": null,
    "high": null,
    "aqua": 23,
-   "noaa20": 82,
-   "reason": "Too few fires this week (82 NOAA-20 cell-days; needs 100)."
+   "noaa20": 92,
+   "reason": "Too few fires this week (92 NOAA-20 cell-days; needs 100)."
   },
   {
    "id": "ECU",
@@ -957,8 +939,8 @@
    "low": null,
    "high": null,
    "aqua": 2,
-   "noaa20": 15,
-   "reason": "Too few fires this week (15 NOAA-20 cell-days; needs 100)."
+   "noaa20": 16,
+   "reason": "Too few fires this week (16 NOAA-20 cell-days; needs 100)."
   },
   {
    "id": "PER",
@@ -974,9 +956,9 @@
    "ratio": null,
    "low": null,
    "high": null,
-   "aqua": 11,
-   "noaa20": 108,
-   "reason": "Too few Aqua cell-days this week (11; needs 30). Aqua may not have passed over much of this area."
+   "aqua": 18,
+   "noaa20": 128,
+   "reason": "Too few Aqua cell-days this week (18; needs 30). Aqua may not have passed over much of this area."
   },
   {
    "id": "SLE",
@@ -992,9 +974,9 @@
    "ratio": null,
    "low": null,
    "high": null,
-   "aqua": 15,
-   "noaa20": 243,
-   "reason": "Too few Aqua cell-days this week (15; needs 30). Aqua may not have passed over much of this area."
+   "aqua": 29,
+   "noaa20": 337,
+   "reason": "Too few Aqua cell-days this week (29; needs 30). Aqua may not have passed over much of this area."
   },
   {
    "id": "NIC",
@@ -1010,9 +992,27 @@
    "ratio": null,
    "low": null,
    "high": null,
-   "aqua": 3,
-   "noaa20": 86,
-   "reason": "Too few fires this week (86 NOAA-20 cell-days; needs 100)."
+   "aqua": 4,
+   "noaa20": 77,
+   "reason": "Too few fires this week (77 NOAA-20 cell-days; needs 100)."
+  },
+  {
+   "id": "SEN",
+   "name": "Senegal",
+   "kind": "country",
+   "box": [
+    12.33209,
+    -17.625043000000005,
+    16.598264,
+    -11.467898999999989
+   ],
+   "status": "unknown",
+   "ratio": null,
+   "low": null,
+   "high": null,
+   "aqua": 28,
+   "noaa20": 393,
+   "reason": "Too few Aqua cell-days this week (28; needs 30). Aqua may not have passed over much of this area."
   },
   {
    "id": "PHL",
@@ -1029,7 +1029,7 @@
    "low": null,
    "high": null,
    "aqua": 26,
-   "noaa20": 115,
+   "noaa20": 108,
    "reason": "Too few Aqua cell-days this week (26; needs 30). Aqua may not have passed over much of this area."
   },
   {
@@ -1046,9 +1046,9 @@
    "ratio": null,
    "low": null,
    "high": null,
-   "aqua": 2,
-   "noaa20": 61,
-   "reason": "Too few fires this week (61 NOAA-20 cell-days; needs 100)."
+   "aqua": 1,
+   "noaa20": 42,
+   "reason": "Too few fires this week (42 NOAA-20 cell-days; needs 100)."
   },
   {
    "id": "UKR",
@@ -1064,8 +1064,8 @@
    "ratio": null,
    "low": null,
    "high": null,
-   "aqua": 1,
-   "noaa20": 14,
+   "aqua": 2,
+   "noaa20": 16,
    "reason": "The December 2013–19 comparison years are incomplete here."
   },
   {
@@ -1082,9 +1082,9 @@
    "ratio": null,
    "low": null,
    "high": null,
-   "aqua": 4,
-   "noaa20": 81,
-   "reason": "Too few fires this week (81 NOAA-20 cell-days; needs 100)."
+   "aqua": 5,
+   "noaa20": 77,
+   "reason": "Too few fires this week (77 NOAA-20 cell-days; needs 100)."
   },
   {
    "id": "CUB",
@@ -1101,8 +1101,8 @@
    "low": null,
    "high": null,
    "aqua": 2,
-   "noaa20": 13,
-   "reason": "Too few fires this week (13 NOAA-20 cell-days; needs 100)."
+   "noaa20": 16,
+   "reason": "Too few fires this week (16 NOAA-20 cell-days; needs 100)."
   },
   {
    "id": "CHL",
@@ -1118,9 +1118,9 @@
    "ratio": null,
    "low": null,
    "high": null,
-   "aqua": 26,
+   "aqua": 29,
    "noaa20": 204,
-   "reason": "Too few Aqua cell-days this week (26; needs 30). Aqua may not have passed over much of this area."
+   "reason": "Too few Aqua cell-days this week (29; needs 30). Aqua may not have passed over much of this area."
   },
   {
    "id": "GTM",
@@ -1136,9 +1136,9 @@
    "ratio": null,
    "low": null,
    "high": null,
-   "aqua": 12,
-   "noaa20": 67,
-   "reason": "Too few fires this week (67 NOAA-20 cell-days; needs 100)."
+   "aqua": 11,
+   "noaa20": 98,
+   "reason": "Too few fires this week (98 NOAA-20 cell-days; needs 100)."
   }
  ],
  "definition": "Same rule as the live check on place reports: this week’s Aqua ÷ NOAA-20 daytime cell-days vs Aqua ÷ S-NPP in the same month of 2013–19. Country areas are bounding rectangles and can include neighbours.",
