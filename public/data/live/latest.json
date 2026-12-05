@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T07:50:56.073Z",
+  "generated_at": "2026-12-05T20:32:28.733Z",
   "feeds": {
     "MODIS": {
-      "rows": 42534,
+      "rows": 45555,
       "first_observation_date": "2026-11-28",
       "last_observation_date": "2026-12-05",
       "platforms": {
@@ -96,7 +96,7 @@
         },
         "A": {
           "name": "Aqua",
-          "detections": 33114,
+          "detections": 36135,
           "presets": {
             "punjab": {
               "name": "Punjab + Haryana",
@@ -145,10 +145,10 @@
                 10,
                 30
               ],
-              "detections": 4074,
-              "median_local_solar_hour": 15.688395666666668,
-              "daytime_detections": 4000,
-              "median_daytime_local_solar_hour": 15.693178
+              "detections": 5841,
+              "median_local_solar_hour": 15.735556000000003,
+              "daytime_detections": 5767,
+              "median_daytime_local_solar_hour": 15.738680666666667
             },
             "kalimantan": {
               "name": "Kalimantan",
@@ -177,16 +177,16 @@
               "median_daytime_local_solar_hour": 15.456146
             }
           },
-          "median_local_solar_hour": 15.757153000000002,
-          "daytime_detections": 30547,
-          "median_daytime_local_solar_hour": 15.797277333333334
+          "median_local_solar_hour": 15.76473733333333,
+          "daytime_detections": 33551,
+          "median_daytime_local_solar_hour": 15.800271333333335
         }
       },
       "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_Global_7d.csv",
       "status": "ok",
-      "fetched_at": "2026-12-05T07:50:56.073Z",
-      "last_attempt_at": "2026-12-05T07:50:56.073Z",
-      "sha256": "e4ac54c7773af2d8f746694cb360842fb35859e0687f718fd8ad3722e421540c",
+      "fetched_at": "2026-12-05T20:32:28.733Z",
+      "last_attempt_at": "2026-12-05T20:32:28.733Z",
+      "sha256": "1a2bc52dd4ed65edd6a8e77db044861b4a41576b2d7da0ceff98886ebd4e3c03",
       "error": null
     },
     "N": {
@@ -284,19 +284,19 @@
       },
       "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
       "status": "header_only",
-      "fetched_at": "2026-12-05T07:50:56.073Z",
-      "last_attempt_at": "2026-12-05T07:50:56.073Z",
+      "fetched_at": "2026-12-05T20:32:28.733Z",
+      "last_attempt_at": "2026-12-05T20:32:28.733Z",
       "sha256": "fe0401e40606fd90dd4cf24dff508a93539089a4aecf701e2a3c85851fe9bf40",
       "error": null
     },
     "J1": {
-      "rows": 293596,
+      "rows": 325167,
       "first_observation_date": "2026-11-28",
       "last_observation_date": "2026-12-05",
       "platforms": {
         "J1": {
           "name": "NOAA-20",
-          "detections": 293596,
+          "detections": 325167,
           "presets": {
             "punjab": {
               "name": "Punjab + Haryana",
@@ -306,10 +306,10 @@
                 32.6,
                 77.6
               ],
-              "detections": 398,
-              "median_local_solar_hour": 13.004379333333333,
-              "daytime_detections": 274,
-              "median_daytime_local_solar_hour": 13.319749333333334
+              "detections": 399,
+              "median_local_solar_hour": 13.005771333333328,
+              "daytime_detections": 275,
+              "median_daytime_local_solar_hour": 13.319892666666668
             },
             "parana": {
               "name": "Paraná Delta",
@@ -319,8 +319,8 @@
                 -32,
                 -58.3
               ],
-              "detections": 85,
-              "median_local_solar_hour": 13.03406666666666,
+              "detections": 86,
+              "median_local_solar_hour": 13.034052999999997,
               "daytime_detections": 46,
               "median_daytime_local_solar_hour": 13.562006666666669
             },
@@ -332,10 +332,10 @@
                 -5,
                 -42
               ],
-              "detections": 3765,
-              "median_local_solar_hour": 13.326957333333333,
-              "daytime_detections": 2371,
-              "median_daytime_local_solar_hour": 13.840816000000004
+              "detections": 3912,
+              "median_local_solar_hour": 13.454269666666665,
+              "daytime_detections": 2518,
+              "median_daytime_local_solar_hour": 13.846162666666665
             },
             "africa": {
               "name": "Central African savanna",
@@ -345,10 +345,10 @@
                 10,
                 30
               ],
-              "detections": 38055,
-              "median_local_solar_hour": 13.555424000000002,
-              "daytime_detections": 34715,
-              "median_daytime_local_solar_hour": 13.624777333333334
+              "detections": 49137,
+              "median_local_solar_hour": 13.538224,
+              "daytime_detections": 45797,
+              "median_daytime_local_solar_hour": 13.573977999999997
             },
             "kalimantan": {
               "name": "Kalimantan",
@@ -358,10 +358,10 @@
                 1,
                 117
               ],
-              "detections": 274,
-              "median_local_solar_hour": 13.281508333333331,
-              "daytime_detections": 184,
-              "median_daytime_local_solar_hour": 13.704846666666665
+              "detections": 275,
+              "median_local_solar_hour": 13.281413999999998,
+              "daytime_detections": 185,
+              "median_daytime_local_solar_hour": 13.702118666666664
             },
             "california": {
               "name": "California",
@@ -371,32 +371,32 @@
                 42,
                 -117
               ],
-              "detections": 411,
-              "median_local_solar_hour": 12.615828666666665,
+              "detections": 461,
+              "median_local_solar_hour": 2.635102,
               "daytime_detections": 213,
               "median_daytime_local_solar_hour": 13.266595333333335
             }
           },
-          "median_local_solar_hour": 13.278752,
-          "daytime_detections": 217553,
-          "median_daytime_local_solar_hour": 13.520776666666663
+          "median_local_solar_hour": 13.30231933333333,
+          "daytime_detections": 246249,
+          "median_daytime_local_solar_hour": 13.520528666666664
         }
       },
       "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_Global_7d.csv",
       "status": "ok",
-      "fetched_at": "2026-12-05T07:50:56.073Z",
-      "last_attempt_at": "2026-12-05T07:50:56.073Z",
-      "sha256": "896c68b36ba73952590fe43c7c4317a80c1e5d4cd2bf0fc7bb2723eaea01e109",
+      "fetched_at": "2026-12-05T20:32:28.733Z",
+      "last_attempt_at": "2026-12-05T20:32:28.733Z",
+      "sha256": "1e46d95082a0c2c50b64624c0e738d7cb94c4a46a2cea66ad47a221e060c63a3",
       "error": null
     },
     "J2": {
-      "rows": 293195,
+      "rows": 318847,
       "first_observation_date": "2026-11-28",
       "last_observation_date": "2026-12-05",
       "platforms": {
         "J2": {
           "name": "NOAA-21",
-          "detections": 293195,
+          "detections": 318847,
           "presets": {
             "punjab": {
               "name": "Punjab + Haryana",
@@ -432,10 +432,10 @@
                 -5,
                 -42
               ],
-              "detections": 3403,
-              "median_local_solar_hour": 13.151817999999999,
-              "daytime_detections": 2085,
-              "median_daytime_local_solar_hour": 13.597637333333331
+              "detections": 3479,
+              "median_local_solar_hour": 13.100724666666665,
+              "daytime_detections": 2161,
+              "median_daytime_local_solar_hour": 13.581943333333328
             },
             "africa": {
               "name": "Central African savanna",
@@ -445,10 +445,10 @@
                 10,
                 30
               ],
-              "detections": 38524,
-              "median_local_solar_hour": 13.133759666666666,
-              "daytime_detections": 34067,
-              "median_daytime_local_solar_hour": 13.198850666666665
+              "detections": 45302,
+              "median_local_solar_hour": 13.131801666666664,
+              "daytime_detections": 40845,
+              "median_daytime_local_solar_hour": 13.19716866666667
             },
             "kalimantan": {
               "name": "Kalimantan",
@@ -458,8 +458,8 @@
                 1,
                 117
               ],
-              "detections": 288,
-              "median_local_solar_hour": 13.409225,
+              "detections": 290,
+              "median_local_solar_hour": 13.409061333333334,
               "daytime_detections": 224,
               "median_daytime_local_solar_hour": 13.458057999999998
             },
@@ -471,22 +471,22 @@
                 42,
                 -117
               ],
-              "detections": 443,
-              "median_local_solar_hour": 2.7014999999999993,
+              "detections": 505,
+              "median_local_solar_hour": 2.6325726666666682,
               "daytime_detections": 197,
               "median_daytime_local_solar_hour": 13.33947066666667
             }
           },
-          "median_local_solar_hour": 13.106371333333335,
-          "daytime_detections": 215446,
-          "median_daytime_local_solar_hour": 13.365388666666664
+          "median_local_solar_hour": 13.120311333333333,
+          "daytime_detections": 237760,
+          "median_daytime_local_solar_hour": 13.363018666666665
         }
       },
       "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_Global_7d.csv",
       "status": "ok",
-      "fetched_at": "2026-12-05T07:50:56.073Z",
-      "last_attempt_at": "2026-12-05T07:50:56.073Z",
-      "sha256": "d9c8fcf5061bdbb2031cd1c5e2998bd4a42abaebaac250bd91de58fc752d4ab2",
+      "fetched_at": "2026-12-05T20:32:28.733Z",
+      "last_attempt_at": "2026-12-05T20:32:28.733Z",
+      "sha256": "12460ebb314e8edcb92c9ed65472bfe5da66aef17c7c4babcb20743a644bd19b",
       "error": null
     }
   },
