@@ -1,30 +1,30 @@
 {
- "generated_utc": "2026-12-07T08:18:28Z",
+ "generated_utc": "2026-12-08T02:04:05Z",
  "window": {
   "first_date": "2026-11-30",
-  "last_date": "2026-12-06"
+  "last_date": "2026-12-07"
  },
  "feeds": {
   "MODIS": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 1132,
+   "rows": 1361,
    "first_date": "2026-11-30",
-   "last_date": "2026-12-06"
+   "last_date": "2026-12-07"
   },
   "J1": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 13275,
+   "rows": 15619,
    "first_date": "2026-11-30",
-   "last_date": "2026-12-06"
+   "last_date": "2026-12-07"
   },
   "J2": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 12772,
+   "rows": 14640,
    "first_date": "2026-11-30",
-   "last_date": "2026-12-06"
+   "last_date": "2026-12-07"
   },
   "N": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_South_Asia_7d.csv",
@@ -43,24 +43,27 @@
  },
  "median_pass_ist": {
   "A": 16.03,
-  "J1": 13.75,
+  "J1": 13.65,
   "J2": 13.43
  },
  "days_with_detections": {
   "T": [],
   "A": [
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-07"
   ],
   "J1": [
    "2026-11-30",
    "2026-12-01",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-07"
   ],
   "J2": [
    "2026-11-30",
    "2026-12-01",
    "2026-12-04",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-07"
   ],
   "N": []
  },
@@ -80,7 +83,7 @@
    "daytime": {
     "T": 0,
     "A": 0,
-    "J1": 2,
+    "J1": 3,
     "J2": 0,
     "N": 0
    }
@@ -120,7 +123,7 @@
    "daytime": {
     "T": 0,
     "A": 0,
-    "J1": 0,
+    "J1": 1,
     "J2": 0,
     "N": 0
    }
@@ -220,8 +223,8 @@
    "daytime": {
     "T": 0,
     "A": 0,
-    "J1": 1,
-    "J2": 1,
+    "J1": 2,
+    "J2": 2,
     "N": 0
    }
   },
@@ -229,7 +232,7 @@
    "name": "Rupnagar",
    "daytime": {
     "T": 0,
-    "A": 0,
+    "A": 1,
     "J1": 1,
     "J2": 0,
     "N": 0
@@ -289,18 +292,21 @@
  "by_date": {
   "T": {},
   "A": {
-   "2026-12-04": 3
+   "2026-12-04": 3,
+   "2026-12-07": 1
   },
   "J1": {
    "2026-11-30": 6,
    "2026-12-01": 11,
-   "2026-12-06": 7
+   "2026-12-06": 7,
+   "2026-12-07": 3
   },
   "J2": {
    "2026-11-30": 1,
    "2026-12-01": 3,
    "2026-12-04": 9,
-   "2026-12-06": 3
+   "2026-12-06": 3,
+   "2026-12-07": 1
   },
   "N": {}
  },
