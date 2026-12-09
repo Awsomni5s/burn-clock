@@ -1,30 +1,30 @@
 {
- "generated_utc": "2026-12-08T18:32:10Z",
+ "generated_utc": "2026-12-09T11:28:33Z",
  "window": {
-  "first_date": "2026-12-01",
-  "last_date": "2026-12-08"
+  "first_date": "2026-12-02",
+  "last_date": "2026-12-09"
  },
  "feeds": {
   "MODIS": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 1260,
-   "first_date": "2026-12-01",
+   "rows": 968,
+   "first_date": "2026-12-02",
    "last_date": "2026-12-08"
   },
   "J1": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 15537,
-   "first_date": "2026-12-01",
-   "last_date": "2026-12-08"
+   "rows": 15382,
+   "first_date": "2026-12-02",
+   "last_date": "2026-12-09"
   },
   "J2": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 14271,
-   "first_date": "2026-12-01",
-   "last_date": "2026-12-08"
+   "rows": 15140,
+   "first_date": "2026-12-02",
+   "last_date": "2026-12-09"
   },
   "N": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_South_Asia_7d.csv",
@@ -43,7 +43,7 @@
  },
  "median_pass_ist": {
   "A": 16.03,
-  "J1": 13.65,
+  "J1": 13.75,
   "J2": 13.43
  },
  "days_with_detections": {
@@ -53,16 +53,15 @@
    "2026-12-07"
   ],
   "J1": [
-   "2026-12-01",
    "2026-12-06",
    "2026-12-07"
   ],
   "J2": [
-   "2026-12-01",
    "2026-12-04",
    "2026-12-06",
    "2026-12-07",
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-09"
   ],
   "N": []
  },
@@ -82,8 +81,8 @@
    "daytime": {
     "T": 0,
     "A": 0,
-    "J1": 3,
-    "J2": 0,
+    "J1": 1,
+    "J2": 1,
     "N": 0
    }
   },
@@ -92,8 +91,8 @@
    "daytime": {
     "T": 0,
     "A": 0,
-    "J1": 3,
-    "J2": 0,
+    "J1": 2,
+    "J2": 2,
     "N": 0
    }
   },
@@ -132,7 +131,7 @@
    "daytime": {
     "T": 0,
     "A": 0,
-    "J1": 1,
+    "J1": 0,
     "J2": 0,
     "N": 0
    }
@@ -182,7 +181,7 @@
    "daytime": {
     "T": 0,
     "A": 2,
-    "J1": 1,
+    "J1": 0,
     "J2": 0,
     "N": 0
    }
@@ -192,7 +191,7 @@
    "daytime": {
     "T": 0,
     "A": 0,
-    "J1": 4,
+    "J1": 2,
     "J2": 1,
     "N": 0
    }
@@ -202,7 +201,7 @@
    "daytime": {
     "T": 0,
     "A": 0,
-    "J1": 2,
+    "J1": 0,
     "J2": 7,
     "N": 0
    }
@@ -213,7 +212,7 @@
     "T": 0,
     "A": 0,
     "J1": 0,
-    "J2": 2,
+    "J2": 0,
     "N": 0
    }
   },
@@ -223,7 +222,7 @@
     "T": 0,
     "A": 0,
     "J1": 1,
-    "J2": 3,
+    "J2": 5,
     "N": 0
    }
   },
@@ -232,8 +231,8 @@
    "daytime": {
     "T": 0,
     "A": 1,
-    "J1": 1,
-    "J2": 0,
+    "J1": 0,
+    "J2": 1,
     "N": 0
    }
   },
@@ -272,8 +271,8 @@
    "daytime": {
     "T": 0,
     "A": 1,
-    "J1": 2,
-    "J2": 0,
+    "J1": 1,
+    "J2": 1,
     "N": 0
    }
   },
@@ -295,16 +294,15 @@
    "2026-12-07": 1
   },
   "J1": {
-   "2026-12-01": 11,
    "2026-12-06": 7,
    "2026-12-07": 3
   },
   "J2": {
-   "2026-12-01": 3,
    "2026-12-04": 9,
    "2026-12-06": 3,
    "2026-12-07": 1,
-   "2026-12-08": 1
+   "2026-12-08": 1,
+   "2026-12-09": 8
   },
   "N": {}
  },
