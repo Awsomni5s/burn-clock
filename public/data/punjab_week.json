@@ -1,30 +1,30 @@
 {
- "generated_utc": "2026-12-10T22:50:31Z",
+ "generated_utc": "2026-12-11T15:11:19Z",
  "window": {
-  "first_date": "2026-12-03",
-  "last_date": "2026-12-10"
+  "first_date": "2026-12-04",
+  "last_date": "2026-12-11"
  },
  "feeds": {
   "MODIS": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 1213,
-   "first_date": "2026-12-03",
-   "last_date": "2026-12-10"
+   "rows": 1342,
+   "first_date": "2026-12-04",
+   "last_date": "2026-12-11"
   },
   "J1": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 16232,
-   "first_date": "2026-12-03",
-   "last_date": "2026-12-10"
+   "rows": 16196,
+   "first_date": "2026-12-04",
+   "last_date": "2026-12-11"
   },
   "J2": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 16582,
-   "first_date": "2026-12-03",
-   "last_date": "2026-12-10"
+   "rows": 16155,
+   "first_date": "2026-12-04",
+   "last_date": "2026-12-11"
   },
   "N": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_South_Asia_7d.csv",
