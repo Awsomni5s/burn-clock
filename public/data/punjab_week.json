@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-17T13:10:20Z",
+ "generated_utc": "2026-12-17T22:08:49Z",
  "window": {
   "first_date": "2026-12-10",
   "last_date": "2026-12-17"
@@ -8,21 +8,21 @@
   "MODIS": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 1504,
+   "rows": 1665,
    "first_date": "2026-12-10",
    "last_date": "2026-12-17"
   },
   "J1": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 15733,
+   "rows": 15753,
    "first_date": "2026-12-10",
    "last_date": "2026-12-17"
   },
   "J2": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 15375,
+   "rows": 15782,
    "first_date": "2026-12-10",
    "last_date": "2026-12-17"
   },
@@ -42,12 +42,15 @@
   "N": "S-NPP VIIRS"
  },
  "median_pass_ist": {
+  "A": 16.07,
   "J1": 13.58,
   "J2": 13.65
  },
  "days_with_detections": {
   "T": [],
-  "A": [],
+  "A": [
+   "2026-12-17"
+  ],
   "J1": [
    "2026-12-12",
    "2026-12-15",
@@ -78,7 +81,7 @@
    "name": "Gurdaspur",
    "daytime": {
     "T": 0,
-    "A": 0,
+    "A": 2,
     "J1": 0,
     "J2": 2,
     "N": 0
@@ -108,7 +111,7 @@
    "name": "Kapurthala",
    "daytime": {
     "T": 0,
-    "A": 0,
+    "A": 2,
     "J1": 2,
     "J2": 2,
     "N": 0
@@ -287,7 +290,9 @@
  ],
  "by_date": {
   "T": {},
-  "A": {},
+  "A": {
+   "2026-12-17": 4
+  },
   "J1": {
    "2026-12-12": 18,
    "2026-12-15": 1,
