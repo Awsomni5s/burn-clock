@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-17T22:09:19.333Z",
+ "generated_utc": "2026-12-18T05:27:46.141Z",
  "window": {
   "first_date": "2026-12-10",
   "last_date": "2026-12-17"
@@ -359,11 +359,11 @@
     -86.811982
    ],
    "status": "within",
-   "ratio": 0.21834572949000128,
+   "ratio": 0.219466414736676,
    "low": 0.21642435302327542,
    "high": 0.29214231910240646,
-   "aqua": 292,
-   "noaa20": 1382,
+   "aqua": 333,
+   "noaa20": 1568,
    "reason": null
   },
   {
@@ -791,11 +791,11 @@
     -66.96465999999998
    ],
    "status": "below",
-   "ratio": 0.19765055615155389,
+   "ratio": 0.20377242255419226,
    "low": 0.26913214617697256,
    "high": 0.3632903979188187,
-   "aqua": 499,
-   "noaa20": 2626,
+   "aqua": 565,
+   "noaa20": 2884,
    "reason": null
   },
   {
@@ -863,11 +863,11 @@
     -117
    ],
    "status": "below",
-   "ratio": 0.16316993946552488,
+   "ratio": 0.15276525465339463,
    "low": 0.17805736944399458,
    "high": 0.518027952600689,
-   "aqua": 31,
-   "noaa20": 195,
+   "aqua": 32,
+   "noaa20": 215,
    "reason": null
   },
   {
@@ -939,8 +939,8 @@
    "low": null,
    "high": null,
    "aqua": 2,
-   "noaa20": 38,
-   "reason": "Too few fires this week (38 NOAA-20 cell-days; needs 100)."
+   "noaa20": 39,
+   "reason": "Too few fires this week (39 NOAA-20 cell-days; needs 100)."
   },
   {
    "id": "RUS",
@@ -1029,8 +1029,8 @@
    "low": null,
    "high": null,
    "aqua": 4,
-   "noaa20": 60,
-   "reason": "Too few fires this week (60 NOAA-20 cell-days; needs 100)."
+   "noaa20": 62,
+   "reason": "Too few fires this week (62 NOAA-20 cell-days; needs 100)."
   },
   {
    "id": "PRY",
@@ -1136,9 +1136,9 @@
    "ratio": null,
    "low": null,
    "high": null,
-   "aqua": 5,
-   "noaa20": 131,
-   "reason": "Too few Aqua cell-days this week (5; needs 30). Aqua may not have passed over much of this area."
+   "aqua": 7,
+   "noaa20": 136,
+   "reason": "Too few Aqua cell-days this week (7; needs 30). Aqua may not have passed over much of this area."
   }
  ],
  "definition": "Same rule as the live check on place reports: this week’s Aqua ÷ NOAA-20 daytime cell-days vs Aqua ÷ S-NPP in the same month of 2013–19. Country areas are bounding rectangles and can include neighbours.",
