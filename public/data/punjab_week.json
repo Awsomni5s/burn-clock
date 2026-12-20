@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T12:22:33Z",
+ "generated_utc": "2026-12-20T21:39:00Z",
  "window": {
   "first_date": "2026-12-13",
   "last_date": "2026-12-20"
@@ -8,7 +8,7 @@
   "MODIS": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 1430,
+   "rows": 1496,
    "first_date": "2026-12-13",
    "last_date": "2026-12-20"
   },
@@ -22,7 +22,7 @@
   "J2": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 14501,
+   "rows": 14577,
    "first_date": "2026-12-13",
    "last_date": "2026-12-20"
   },
@@ -49,7 +49,8 @@
  "days_with_detections": {
   "T": [],
   "A": [
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-20"
   ],
   "J1": [
    "2026-12-15",
@@ -254,7 +255,7 @@
    "name": "Fazilka",
    "daytime": {
     "T": 0,
-    "A": 0,
+    "A": 1,
     "J1": 0,
     "J2": 2,
     "N": 0
@@ -294,7 +295,8 @@
  "by_date": {
   "T": {},
   "A": {
-   "2026-12-17": 4
+   "2026-12-17": 4,
+   "2026-12-20": 1
   },
   "J1": {
    "2026-12-15": 1,
