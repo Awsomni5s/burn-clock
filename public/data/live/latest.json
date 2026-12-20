@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T21:21:50.889Z",
+  "generated_at": "2026-12-20T05:05:53.971Z",
   "feeds": {
     "MODIS": {
-      "rows": 53004,
+      "rows": 53593,
       "first_observation_date": "2026-12-12",
       "last_observation_date": "2026-12-19",
       "platforms": {
@@ -96,7 +96,7 @@
         },
         "A": {
           "name": "Aqua",
-          "detections": 53004,
+          "detections": 53593,
           "presets": {
             "punjab": {
               "name": "Punjab + Haryana",
@@ -171,22 +171,22 @@
                 42,
                 -117
               ],
-              "detections": 29,
-              "median_local_solar_hour": 15.329783333333332,
-              "daytime_detections": 29,
-              "median_daytime_local_solar_hour": 15.329783333333332
+              "detections": 31,
+              "median_local_solar_hour": 15.33095733333333,
+              "daytime_detections": 31,
+              "median_daytime_local_solar_hour": 15.33095733333333
             }
           },
-          "median_local_solar_hour": 15.784790333333337,
-          "daytime_detections": 50131,
-          "median_daytime_local_solar_hour": 15.803594666666669
+          "median_local_solar_hour": 15.78322,
+          "daytime_detections": 50695,
+          "median_daytime_local_solar_hour": 15.802059999999997
         }
       },
       "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_Global_7d.csv",
       "status": "ok",
-      "fetched_at": "2026-12-19T21:21:50.889Z",
-      "last_attempt_at": "2026-12-19T21:21:50.889Z",
-      "sha256": "79d5d9b7033a53d5e2caadd6bb7ed03564a4097dac875f8a8c64182b255ffdc1",
+      "fetched_at": "2026-12-20T05:05:53.971Z",
+      "last_attempt_at": "2026-12-20T05:05:53.971Z",
+      "sha256": "6ae8d2c4d93d6ba28675f4f505a2db695fdaf966d51a272c9e98b6253eb6f4f3",
       "error": null
     },
     "N": {
@@ -284,19 +284,19 @@
       },
       "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
       "status": "header_only",
-      "fetched_at": "2026-12-19T21:21:50.889Z",
-      "last_attempt_at": "2026-12-19T21:21:50.889Z",
+      "fetched_at": "2026-12-20T05:05:53.971Z",
+      "last_attempt_at": "2026-12-20T05:05:53.971Z",
       "sha256": "fe0401e40606fd90dd4cf24dff508a93539089a4aecf701e2a3c85851fe9bf40",
       "error": null
     },
     "J1": {
-      "rows": 437551,
+      "rows": 444911,
       "first_observation_date": "2026-12-12",
       "last_observation_date": "2026-12-19",
       "platforms": {
         "J1": {
           "name": "NOAA-20",
-          "detections": 437551,
+          "detections": 444911,
           "presets": {
             "punjab": {
               "name": "Punjab + Haryana",
@@ -306,8 +306,8 @@
                 32.6,
                 77.6
               ],
-              "detections": 244,
-              "median_local_solar_hour": 12.908445,
+              "detections": 247,
+              "median_local_solar_hour": 12.903288666666668,
               "daytime_detections": 171,
               "median_daytime_local_solar_hour": 13.100842
             },
@@ -345,8 +345,8 @@
                 10,
                 30
               ],
-              "detections": 93903,
-              "median_local_solar_hour": 13.296206666666663,
+              "detections": 96224,
+              "median_local_solar_hour": 13.275071666666665,
               "daytime_detections": 76384,
               "median_daytime_local_solar_hour": 13.473028
             },
@@ -371,32 +371,32 @@
                 42,
                 -117
               ],
-              "detections": 666,
-              "median_local_solar_hour": 11.816858666666668,
-              "daytime_detections": 341,
-              "median_daytime_local_solar_hour": 12.803376
+              "detections": 677,
+              "median_local_solar_hour": 11.933822,
+              "daytime_detections": 352,
+              "median_daytime_local_solar_hour": 12.825816666666668
             }
           },
-          "median_local_solar_hour": 13.28494666666667,
-          "daytime_detections": 336382,
-          "median_daytime_local_solar_hour": 13.485280000000003
+          "median_local_solar_hour": 13.271433333333334,
+          "daytime_detections": 337350,
+          "median_daytime_local_solar_hour": 13.485139333333333
         }
       },
       "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_Global_7d.csv",
       "status": "ok",
-      "fetched_at": "2026-12-19T21:21:50.889Z",
-      "last_attempt_at": "2026-12-19T21:21:50.889Z",
-      "sha256": "b0929e2f00b38c9758858d9815154c21e3c7b9fa5a0d8e6f9cc02375789a4de9",
+      "fetched_at": "2026-12-20T05:05:53.971Z",
+      "last_attempt_at": "2026-12-20T05:05:53.971Z",
+      "sha256": "785baf7c4f222513cc1b932bade75973faa5e9cde3f2da2d32c7a669888a8eca",
       "error": null
     },
     "J2": {
-      "rows": 424694,
+      "rows": 427664,
       "first_observation_date": "2026-12-12",
       "last_observation_date": "2026-12-19",
       "platforms": {
         "J2": {
           "name": "NOAA-21",
-          "detections": 424694,
+          "detections": 427664,
           "presets": {
             "punjab": {
               "name": "Punjab + Haryana",
@@ -406,8 +406,8 @@
                 32.6,
                 77.6
               ],
-              "detections": 191,
-              "median_local_solar_hour": 12.929635333333337,
+              "detections": 205,
+              "median_local_solar_hour": 12.665407333333334,
               "daytime_detections": 116,
               "median_daytime_local_solar_hour": 13.264783000000001
             },
@@ -471,22 +471,22 @@
                 42,
                 -117
               ],
-              "detections": 589,
-              "median_local_solar_hour": 12.326610666666667,
-              "daytime_detections": 346,
-              "median_daytime_local_solar_hour": 13.104962
+              "detections": 594,
+              "median_local_solar_hour": 12.326539666666665,
+              "daytime_detections": 351,
+              "median_daytime_local_solar_hour": 13.104774666666671
             }
           },
-          "median_local_solar_hour": 13.199346333333335,
-          "daytime_detections": 329927,
-          "median_daytime_local_solar_hour": 13.379652666666665
+          "median_local_solar_hour": 13.194689,
+          "daytime_detections": 330283,
+          "median_daytime_local_solar_hour": 13.379725999999998
         }
       },
       "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_Global_7d.csv",
       "status": "ok",
-      "fetched_at": "2026-12-19T21:21:50.889Z",
-      "last_attempt_at": "2026-12-19T21:21:50.889Z",
-      "sha256": "2d457bd644dfc98b12c040d02e9b8debf4d5862678f811dfe37c0d429f27a3ad",
+      "fetched_at": "2026-12-20T05:05:53.971Z",
+      "last_attempt_at": "2026-12-20T05:05:53.971Z",
+      "sha256": "a0525ebd47ac4359072e6857c8fc1b6378f4179ec83bd960500e5495d7590a8b",
       "error": null
     }
   },
