@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T06:41:51Z",
+ "generated_utc": "2026-12-28T22:30:50Z",
  "window": {
   "first_date": "2026-12-21",
   "last_date": "2026-12-28"
@@ -8,23 +8,23 @@
   "MODIS": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 943,
+   "rows": 1148,
    "first_date": "2026-12-21",
    "last_date": "2026-12-28"
   },
   "J1": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 11882,
+   "rows": 13030,
    "first_date": "2026-12-21",
-   "last_date": "2026-12-27"
+   "last_date": "2026-12-28"
   },
   "J2": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 10642,
+   "rows": 11860,
    "first_date": "2026-12-21",
-   "last_date": "2026-12-27"
+   "last_date": "2026-12-28"
   },
   "N": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_South_Asia_7d.csv",
@@ -42,7 +42,7 @@
   "N": "S-NPP VIIRS"
  },
  "median_pass_ist": {
-  "J1": 13.47,
+  "J1": 13.58,
   "J2": 13.87
  },
  "days_with_detections": {
@@ -53,7 +53,8 @@
    "2026-12-22",
    "2026-12-23",
    "2026-12-24",
-   "2026-12-26"
+   "2026-12-26",
+   "2026-12-28"
   ],
   "J2": [
    "2026-12-21",
@@ -140,7 +141,7 @@
    "daytime": {
     "T": 0,
     "A": 0,
-    "J1": 0,
+    "J1": 13,
     "J2": 0,
     "N": 0
    }
@@ -210,7 +211,7 @@
    "daytime": {
     "T": 0,
     "A": 0,
-    "J1": 0,
+    "J1": 1,
     "J2": 0,
     "N": 0
    }
@@ -294,7 +295,8 @@
    "2026-12-22": 3,
    "2026-12-23": 10,
    "2026-12-24": 3,
-   "2026-12-26": 2
+   "2026-12-26": 2,
+   "2026-12-28": 14
   },
   "J2": {
    "2026-12-21": 5,
