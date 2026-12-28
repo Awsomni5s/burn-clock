@@ -1,29 +1,29 @@
 {
- "generated_utc": "2026-12-27T22:19:18Z",
+ "generated_utc": "2026-12-28T06:41:51Z",
  "window": {
-  "first_date": "2026-12-20",
-  "last_date": "2026-12-27"
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-28"
  },
  "feeds": {
   "MODIS": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 1118,
-   "first_date": "2026-12-20",
-   "last_date": "2026-12-27"
+   "rows": 943,
+   "first_date": "2026-12-21",
+   "last_date": "2026-12-28"
   },
   "J1": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 12949,
-   "first_date": "2026-12-20",
+   "rows": 11882,
+   "first_date": "2026-12-21",
    "last_date": "2026-12-27"
   },
   "J2": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 12171,
-   "first_date": "2026-12-20",
+   "rows": 10642,
+   "first_date": "2026-12-21",
    "last_date": "2026-12-27"
   },
   "N": {
@@ -42,15 +42,12 @@
   "N": "S-NPP VIIRS"
  },
  "median_pass_ist": {
-  "A": 16.32,
   "J1": 13.47,
-  "J2": 13.43
+  "J2": 13.87
  },
  "days_with_detections": {
   "T": [],
-  "A": [
-   "2026-12-20"
-  ],
+  "A": [],
   "J1": [
    "2026-12-21",
    "2026-12-22",
@@ -59,7 +56,6 @@
    "2026-12-26"
   ],
   "J2": [
-   "2026-12-20",
    "2026-12-21",
    "2026-12-22",
    "2026-12-23",
@@ -85,7 +81,7 @@
     "T": 0,
     "A": 0,
     "J1": 9,
-    "J2": 5,
+    "J2": 4,
     "N": 0
    }
   },
@@ -145,7 +141,7 @@
     "T": 0,
     "A": 0,
     "J1": 0,
-    "J2": 16,
+    "J2": 0,
     "N": 0
    }
   },
@@ -195,7 +191,7 @@
     "T": 0,
     "A": 0,
     "J1": 1,
-    "J2": 4,
+    "J2": 3,
     "N": 0
    }
   },
@@ -215,7 +211,7 @@
     "T": 0,
     "A": 0,
     "J1": 0,
-    "J2": 1,
+    "J2": 0,
     "N": 0
    }
   },
@@ -235,7 +231,7 @@
     "T": 0,
     "A": 0,
     "J1": 1,
-    "J2": 2,
+    "J2": 1,
     "N": 0
    }
   },
@@ -253,7 +249,7 @@
    "name": "Fazilka",
    "daytime": {
     "T": 0,
-    "A": 1,
+    "A": 0,
     "J1": 1,
     "J2": 1,
     "N": 0
@@ -285,16 +281,14 @@
     "T": 0,
     "A": 0,
     "J1": 0,
-    "J2": 4,
+    "J2": 3,
     "N": 0
    }
   }
  ],
  "by_date": {
   "T": {},
-  "A": {
-   "2026-12-20": 1
-  },
+  "A": {},
   "J1": {
    "2026-12-21": 7,
    "2026-12-22": 3,
@@ -303,7 +297,6 @@
    "2026-12-26": 2
   },
   "J2": {
-   "2026-12-20": 21,
    "2026-12-21": 5,
    "2026-12-22": 2,
    "2026-12-23": 3,
