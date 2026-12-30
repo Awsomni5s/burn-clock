@@ -1,29 +1,29 @@
 {
- "generated_utc": "2026-12-29T20:00:04Z",
+ "generated_utc": "2026-12-30T06:34:17Z",
  "window": {
-  "first_date": "2026-12-22",
+  "first_date": "2026-12-23",
   "last_date": "2026-12-29"
  },
  "feeds": {
   "MODIS": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 1221,
-   "first_date": "2026-12-22",
+   "rows": 1105,
+   "first_date": "2026-12-23",
    "last_date": "2026-12-29"
   },
   "J1": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 12887,
-   "first_date": "2026-12-22",
+   "rows": 11940,
+   "first_date": "2026-12-23",
    "last_date": "2026-12-29"
   },
   "J2": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 11673,
-   "first_date": "2026-12-22",
+   "rows": 11209,
+   "first_date": "2026-12-23",
    "last_date": "2026-12-29"
   },
   "N": {
@@ -49,14 +49,12 @@
   "T": [],
   "A": [],
   "J1": [
-   "2026-12-22",
    "2026-12-23",
    "2026-12-24",
    "2026-12-26",
    "2026-12-28"
   ],
   "J2": [
-   "2026-12-22",
    "2026-12-23",
    "2026-12-24",
    "2026-12-26",
@@ -71,7 +69,7 @@
     "T": 0,
     "A": 0,
     "J1": 0,
-    "J2": 1,
+    "J2": 0,
     "N": 0
    }
   },
@@ -80,7 +78,7 @@
    "daytime": {
     "T": 0,
     "A": 0,
-    "J1": 4,
+    "J1": 2,
     "J2": 4,
     "N": 0
    }
@@ -171,7 +169,7 @@
     "T": 0,
     "A": 0,
     "J1": 1,
-    "J2": 1,
+    "J2": 0,
     "N": 0
    }
   },
@@ -250,7 +248,7 @@
    "daytime": {
     "T": 0,
     "A": 0,
-    "J1": 1,
+    "J1": 0,
     "J2": 1,
     "N": 0
    }
@@ -290,14 +288,12 @@
   "T": {},
   "A": {},
   "J1": {
-   "2026-12-22": 3,
    "2026-12-23": 10,
    "2026-12-24": 3,
    "2026-12-26": 2,
    "2026-12-28": 14
   },
   "J2": {
-   "2026-12-22": 2,
    "2026-12-23": 3,
    "2026-12-24": 9,
    "2026-12-26": 1,
