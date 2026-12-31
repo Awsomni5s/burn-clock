@@ -1,29 +1,29 @@
 {
- "generated_utc": "2026-12-30T19:35:51Z",
+ "generated_utc": "2026-12-31T06:26:43Z",
  "window": {
-  "first_date": "2026-12-23",
-  "last_date": "2026-12-30"
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-31"
  },
  "feeds": {
   "MODIS": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 1427,
-   "first_date": "2026-12-23",
-   "last_date": "2026-12-30"
+   "rows": 1301,
+   "first_date": "2026-12-24",
+   "last_date": "2026-12-31"
   },
   "J1": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 13155,
-   "first_date": "2026-12-23",
+   "rows": 12023,
+   "first_date": "2026-12-24",
    "last_date": "2026-12-30"
   },
   "J2": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 12605,
-   "first_date": "2026-12-23",
+   "rows": 11889,
+   "first_date": "2026-12-24",
    "last_date": "2026-12-30"
   },
   "N": {
@@ -49,13 +49,11 @@
   "T": [],
   "A": [],
   "J1": [
-   "2026-12-23",
    "2026-12-24",
    "2026-12-26",
    "2026-12-28"
   ],
   "J2": [
-   "2026-12-23",
    "2026-12-24",
    "2026-12-26",
    "2026-12-29"
@@ -78,7 +76,7 @@
    "daytime": {
     "T": 0,
     "A": 0,
-    "J1": 2,
+    "J1": 1,
     "J2": 4,
     "N": 0
    }
@@ -88,7 +86,7 @@
    "daytime": {
     "T": 0,
     "A": 0,
-    "J1": 1,
+    "J1": 0,
     "J2": 1,
     "N": 0
    }
@@ -108,7 +106,7 @@
    "daytime": {
     "T": 0,
     "A": 0,
-    "J1": 1,
+    "J1": 0,
     "J2": 0,
     "N": 0
    }
@@ -148,7 +146,7 @@
    "daytime": {
     "T": 0,
     "A": 0,
-    "J1": 1,
+    "J1": 0,
     "J2": 0,
     "N": 0
    }
@@ -188,7 +186,7 @@
    "daytime": {
     "T": 0,
     "A": 0,
-    "J1": 1,
+    "J1": 0,
     "J2": 1,
     "N": 0
    }
@@ -218,7 +216,7 @@
    "daytime": {
     "T": 0,
     "A": 0,
-    "J1": 7,
+    "J1": 2,
     "J2": 3,
     "N": 0
    }
@@ -279,7 +277,7 @@
     "T": 0,
     "A": 0,
     "J1": 0,
-    "J2": 3,
+    "J2": 0,
     "N": 0
    }
   }
@@ -288,13 +286,11 @@
   "T": {},
   "A": {},
   "J1": {
-   "2026-12-23": 10,
    "2026-12-24": 3,
    "2026-12-26": 2,
    "2026-12-28": 14
   },
   "J2": {
-   "2026-12-23": 3,
    "2026-12-24": 9,
    "2026-12-26": 1,
    "2026-12-29": 1
