@@ -1,29 +1,29 @@
 {
- "generated_utc": "2026-12-31T19:53:10Z",
+ "generated_utc": "2027-01-01T06:58:35Z",
  "window": {
-  "first_date": "2026-12-24",
+  "first_date": "2026-12-25",
   "last_date": "2026-12-31"
  },
  "feeds": {
   "MODIS": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 1396,
-   "first_date": "2026-12-24",
+   "rows": 1194,
+   "first_date": "2026-12-25",
    "last_date": "2026-12-31"
   },
   "J1": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 13096,
-   "first_date": "2026-12-24",
+   "rows": 11853,
+   "first_date": "2026-12-25",
    "last_date": "2026-12-31"
   },
   "J2": {
    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_South_Asia_7d.csv",
    "http_status": 200,
-   "rows": 13126,
-   "first_date": "2026-12-24",
+   "rows": 11977,
+   "first_date": "2026-12-25",
    "last_date": "2026-12-31"
   },
   "N": {
@@ -43,19 +43,17 @@
  },
  "median_pass_ist": {
   "J1": 13.58,
-  "J2": 13.87
+  "J2": 13.33
  },
  "days_with_detections": {
   "T": [],
   "A": [],
   "J1": [
-   "2026-12-24",
    "2026-12-26",
    "2026-12-28",
    "2026-12-31"
   ],
   "J2": [
-   "2026-12-24",
    "2026-12-26",
    "2026-12-29",
    "2026-12-31"
@@ -78,8 +76,8 @@
    "daytime": {
     "T": 0,
     "A": 0,
-    "J1": 2,
-    "J2": 4,
+    "J1": 1,
+    "J2": 0,
     "N": 0
    }
   },
@@ -189,7 +187,7 @@
     "T": 0,
     "A": 0,
     "J1": 0,
-    "J2": 2,
+    "J2": 1,
     "N": 0
    }
   },
@@ -218,8 +216,8 @@
    "daytime": {
     "T": 0,
     "A": 0,
-    "J1": 2,
-    "J2": 3,
+    "J1": 0,
+    "J2": 0,
     "N": 0
    }
   },
@@ -229,7 +227,7 @@
     "T": 0,
     "A": 0,
     "J1": 1,
-    "J2": 1,
+    "J2": 0,
     "N": 0
    }
   },
@@ -288,13 +286,11 @@
   "T": {},
   "A": {},
   "J1": {
-   "2026-12-24": 3,
    "2026-12-26": 2,
    "2026-12-28": 14,
    "2026-12-31": 1
   },
   "J2": {
-   "2026-12-24": 9,
    "2026-12-26": 1,
    "2026-12-29": 1,
    "2026-12-31": 2
